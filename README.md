@@ -14,7 +14,6 @@ A simple, command-line based encryption and decryption tool built with Python.
    - Press D to decrypt a message.
 
 ## Planned Updates 
-
 - Implement Dictionary data structures to improve character lookup performance from O(N) to O(1).
 - Add functionality to export and import the encryption key (e.g., to a .txt or .json file) so messages can be decrypted across different sessions.
 - Enhance error handling for unsupported characters.

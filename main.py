@@ -13,7 +13,7 @@ print("******************************************")
 
 while cr :
     print("If you wanna Encrypt your message press E ")
-    print("Ief you wanna Decrypt your message press D ")
+    print("If you wanna Decrypt your message press D ")
     
     option = input("(E/D) ").upper()
 
